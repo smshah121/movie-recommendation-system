@@ -1,0 +1,106 @@
+title,genre,rating,FirstMovieRecommendation,SecondMovieRecommendation
+Avengers,Action,4.8,Iron Man,Thor
+John Wick,Action,4.5,Equalizer,Mission Impossible
+Fast and Furious,Action,4.1,Need for Speed,Transporter
+Top Gun Maverick,Action,4.7,Behind Enemy Lines,Stealth
+Batman Begins,Action,4.6,The Dark Knight,Superman Returns
+Die Hard,Action,4.5,Lethal Weapon,The Rock
+Mission Impossible,Action,4.4,Jason Bourne,Salt
+Mad Max Fury Road,Action,4.3,Dredd,Upgrade
+Extraction,Action,4.2,6 Underground,The Gray Man
+Black Hawk Down,Action,4.4,Lone Survivor,American Sniper
+Gladiator,Action,4.6,300,Troy
+Edge of Tomorrow,Action,4.3,Elysium,Oblivion
+Transformers,Action,4.0,Pacific Rim,Godzilla
+Predator,Action,4.2,Terminator,RoboCop
+The A-Team,Action,4.0,21 Jump Street,Bad Boys
+Home Alone,Comedy,4.2,Mr Bean,The Mask
+The Hangover,Comedy,4.0,Superbad,21 Jump Street
+Elf,Comedy,4.3,Four Christmases,The Holiday
+Dumb and Dumber,Comedy,4.1,Ace Ventura,Liar Liar
+Bridesmaids,Comedy,4.2,Girls Trip,Bachelorette
+Grown Ups,Comedy,4.0,Click,Billy Madison
+Anchorman,Comedy,4.1,Step Brothers,Talladega Nights
+The Grand Budapest Hotel,Comedy,4.4,Moonrise Kingdom,Fantastic Mr Fox
+Knives Out,Comedy,4.5,Murder Mystery,Clue
+Crazy Rich Asians,Comedy,4.1,The Proposal,Holidate
+Mean Girls,Comedy,4.3,Legally Blonde,Clueless
+Game Night,Comedy,4.2,Players,Date Night
+What We Do in the Shadows,Comedy,4.3,Thor Ragnarok,The Nice Guys
+Superbad,Comedy,4.0,Pineapple Express,This Is the End
+Hitch,Comedy,4.1,About Time,Just Friends
+Conjuring,Horror,4.0,Insidious,Annabelle
+IT,Horror,4.3,The Nun,Smile
+Hereditary,Horror,4.4,Midsommar,The Witch
+Get Out,Horror,4.5,Us,Nope
+A Quiet Place,Horror,4.3,Bird Box,Don't Breathe
+The Shining,Horror,4.6,Doctor Sleep,1408
+Sinister,Horror,4.1,The Black Phone,Oculus
+Halloween,Horror,4.2,Friday the 13th,A Nightmare on Elm Street
+Paranormal Activity,Horror,4.0,REC,The Blair Witch Project
+Drag Me to Hell,Horror,4.1,Evil Dead,Cabin in the Woods
+Scream,Horror,4.3,I Know What You Did Last Summer,Urban Legend
+The Ring,Horror,4.2,The Grudge,Lights Out
+Talk to Me,Horror,4.3,Malignant,Barbarian
+The Babadook,Horror,4.2,The Wailing,It Follows
+M3GAN,Horror,4.0,Annabelle Comes Home,Child's Play
+Titanic,Romance,4.7,The Notebook,La La Land
+Me Before You,Romance,4.1,Dear John,The Vow
+The Notebook,Romance,4.6,A Walk to Remember,Nicholas Sparks
+Crazy Stupid Love,Romance,4.3,Hitch,Something Borrowed
+Pride and Prejudice,Romance,4.5,Sense and Sensibility,Emma
+500 Days of Summer,Romance,4.2,Eternal Sunshine,Blue Valentine
+About Time,Romance,4.4,One Day,The Time Traveler's Wife
+La La Land,Romance,4.6,Whiplash,Sing Street
+Before Sunrise,Romance,4.5,Before Sunset,Before Midnight
+Notting Hill,Romance,4.3,Love Actually,Four Weddings and a Funeral
+The Fault in Our Stars,Romance,4.2,If I Stay,All the Bright Places
+To All the Boys I Loved Before,Romance,4.1,The Kissing Booth,Sierra Burgess
+Purple Hearts,Romance,4.0,Last Letter from Your Lover,After
+Leap Year,Romance,4.0,The Proposal,When in Rome
+Always Be My Maybe,Romance,4.1,Plus One,Set It Up
+The Silence of the Lambs,Thriller,4.6,Seven,Zodiac
+Gone Girl,Thriller,4.5,The Girl with the Dragon Tattoo,Sharp Objects
+Parasite,Thriller,4.8,Memories of Murder,Burning
+Prisoners,Thriller,4.5,Zodiac,Mystic River
+Shutter Island,Thriller,4.4,The Machinist,Black Swan
+Nocturnal Animals,Thriller,4.3,Enemy,Arrival
+Oldboy,Thriller,4.6,I Saw the Devil,A Tale of Two Sisters
+The Gift,Thriller,4.2,Compliance,Cheap Thrills
+Nightcrawler,Thriller,4.5,Drive,Locke
+The Talented Mr Ripley,Thriller,4.3,Match Point,Stoker
+The Sixth Sense,Thriller,4.5,The Others,Premonition
+Memento,Thriller,4.6,Following,The Prestige
+Rear Window,Thriller,4.5,Vertigo,Rope
+Joker,Thriller,4.7,Taxi Driver,A Clockwork Orange
+Se7en,Thriller,4.6,Fincher Fight Club,The Game
+Toy Story,Animation,4.5,A Bug's Life,Monsters Inc
+The Lion King,Animation,4.7,The Jungle Book,Bambi
+Spirited Away,Animation,4.8,My Neighbor Totoro,Princess Mononoke
+Inside Out,Animation,4.6,Soul,Turning Red
+Coco,Animation,4.5,The Book of Life,Miguel
+Frozen,Animation,4.3,Tangled,Brave
+Moana,Animation,4.4,Lilo and Stitch,Raya
+Zootopia,Animation,4.5,Bolt,Wreck It Ralph
+Finding Nemo,Animation,4.6,Finding Dory,The Little Mermaid
+Kung Fu Panda,Animation,4.4,How to Train Your Dragon,Megamind
+Spider-Man Into the Spider-Verse,Animation,4.8,The Mitchells vs Machines,Puss in Boots
+Encanto,Animation,4.3,Wish,Strange World
+Wallace and Gromit,Animation,4.4,Chicken Run,Shaun the Sheep
+The Incredibles,Animation,4.7,Incredibles 2,Big Hero 6
+Klaus,Animation,4.5,The Nightmare Before Christmas,Coraline
+Inception,Sci-Fi,4.8,Interstellar,Tenet
+The Matrix,Sci-Fi,4.7,Dark City,Equilibrium
+Interstellar,Sci-Fi,4.6,The Martian,Gravity
+Dune,Sci-Fi,4.5,Blade Runner 2049,Arrival
+Arrival,Sci-Fi,4.5,Contact,Annihilation
+Ex Machina,Sci-Fi,4.4,Her,Upgrade
+The Martian,Sci-Fi,4.5,Apollo 13,Gravity
+Blade Runner 2049,Sci-Fi,4.6,Ghost in the Shell,Alita Battle Angel
+Annihilation,Sci-Fi,4.3,Stalker,Under the Skin
+Wall-E,Sci-Fi,4.6,Short Circuit,A.I. Artificial Intelligence
+District 9,Sci-Fi,4.4,Elysium,Chronicle
+Moon,Sci-Fi,4.4,Source Code,Coherence
+Looper,Sci-Fi,4.2,Predestination,12 Monkeys
+Gravity,Sci-Fi,4.3,Europa Report,The Martian
+Minority Report,Sci-Fi,4.4,Total Recall,I Robot
